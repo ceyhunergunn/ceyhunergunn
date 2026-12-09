@@ -8,10 +8,6 @@
 
 <br/>
 
-## About
-
-Frontend developer based in Turkey. I like building clean web interfaces and experimenting with AI-assisted workflows.
-
 ## Tech stack
 
 <div align="center">
