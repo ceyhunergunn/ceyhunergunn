@@ -2,7 +2,7 @@
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&pause=1200&color=6366F1&center=true&vCenter=true&width=520&lines=Fast+and+clean+interfaces;React+%C2%B7+TypeScript+%C2%B7+Next.js;From+idea+to+prototype)](https://github.com/ceyhunergunn)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&pause=1200&color=6366F1&center=true&vCenter=true&width=520&lines=React+%C2%B7+TypeScript+%C2%B7+Next.js;From+idea+to+prototype)](https://github.com/ceyhunergunn)
 
 </div>
 
