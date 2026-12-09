@@ -10,7 +10,7 @@
 
 ## About
 
-Frontend developer from Turkey. I turn ideas into working prototypes fast.
+Frontend developer based in Turkey. I like building clean web interfaces and experimenting with AI-assisted workflows.
 
 ## Tech stack
 
