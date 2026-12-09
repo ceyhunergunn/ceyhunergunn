@@ -1,11 +1,5 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:0f172a,100:6366f1&text=Ceyhun%20Ergün&fontColor=ffffff&fontSize=52&fontAlignY=38&desc=Frontend%20Developer%20%C2%B7%20Turkey%20%F0%9F%87%B9%F0%9F%87%B7&descAlignY=60&descSize=18" width="100%" alt="Ceyhun Ergün — Frontend Developer" />
 
-<div align="center">
-
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&pause=1200&color=6366F1&center=true&vCenter=true&width=520&lines=React+%C2%B7+TypeScript+%C2%B7+Next.js;From+idea+to+prototype)](https://github.com/ceyhunergunn)
-
-</div>
-
 <br/>
 
 ## Tech stack
