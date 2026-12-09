@@ -30,15 +30,6 @@
 
 </div>
 
-## GitHub istatistikleri
-
-<div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=ceyhunergunn&show_icons=true&theme=radical&hide_border=true&bg_color=0f172a" alt="GitHub stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ceyhunergunn&layout=compact&theme=radical&hide_border=true&bg_color=0f172a" alt="Top languages" />
-
-</div>
-
 <div align="center">
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ergunceyhun/)
