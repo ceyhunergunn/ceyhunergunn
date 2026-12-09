@@ -8,11 +8,9 @@
 
 <br/>
 
-## Hakkımda
+## About
 
-- 🎨 Frontend ağırlıklı çalışıyorum; fikri hızla çalışan prototipe çeviriyorum
-- 🤖 Yapay zekâ ajanlarıyla ürün geliştirme akışları kuruyorum
-- 🛍️ Son dönemde e-ticaret araçlarıyla uğraşıyorum
+Frontend developer from Turkey. I turn ideas into working prototypes fast.
 
 ## Teknolojiler
 
